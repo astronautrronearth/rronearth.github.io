@@ -15,6 +15,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 19px;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -26,7 +27,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: "Segoe UI", Helvetica, Arial, sans-serif;
-  font-size: 17px;
+  font-size: 1rem;
   line-height: 1.6;
   overflow-x: hidden;
 }
@@ -518,7 +519,59 @@ a {
   font-size: 0.8rem;
 }
 
+@media (min-width: 901px) {
+  .content-section {
+    padding: 32px 0;
+  }
+
+  .section-label {
+    font-size: 0.78rem;
+  }
+
+  .header-contact {
+    font-size: 0.92rem;
+  }
+
+  .top-nav a {
+    font-size: 0.88rem;
+  }
+
+  .static-tag,
+  .research-meta {
+    font-size: 0.7rem;
+  }
+
+  .status-tag {
+    font-size: 0.67rem;
+  }
+
+  .research-inline-list {
+    font-size: 1.04rem;
+  }
+
+  .gratitude-line {
+    font-size: 1.02rem;
+  }
+
+  .experience-year {
+    font-size: 0.7rem;
+  }
+
+  .experience-description {
+    font-size: 0.94rem;
+    line-height: 1.6;
+  }
+
+  .site-footer {
+    font-size: 0.86rem;
+  }
+}
+
 @media (max-width: 900px) {
+  html {
+    font-size: 17px;
+  }
+
   .experience-two-col {
     grid-template-columns: 1fr;
   }
@@ -548,6 +601,10 @@ a {
 }
 
 @media (max-width: 560px) {
+  html {
+    font-size: 16px;
+  }
+
   .page-wrap,
   .site-footer {
     width: 100%;
